@@ -1,0 +1,59 @@
+body{
+    margin:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: blueviolet;
+}
+#gameCanvas{
+    background-color: aqua;
+    border:2px solid #000;
+    display: block; /* 隙間をなくすために追加 */
+}
+
+/* スタートボタンのデザイン（Canvasの真ん中に重ねる） */
+#startButton {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* ボタンの真ん中を中央に合わせる */
+    padding: 12px 24px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #ff0000;
+    color: white;
+    border: 2px solid #000;
+    cursor: pointer;
+    box-shadow: 4px 4px 0px #000; /* レトロな影 */
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+/* ボタンにマウスを乗せたときの効果 */
+#startButton:hover {
+    background-color: #ff3333;
+}
+
+/* ボタンが非表示（ゲーム中）のとき用の設定 */
+.hidden {
+    display: none !important;
+}
+
+/* 豆知識を表示するボックスのデザイン */
+#triviaBox {
+    position: absolute;
+    top: 20px;          /* 上からの位置 */
+    left: 50%;
+    transform: translateX(-50%); /* 真ん中寄せ */
+    width: 80%;         /* 横幅 */
+    background-color: rgba(0, 0, 0, 0.7); /* 少し透ける黒 */
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    text-align: center;
+    border: 1px solid #ff0000; /* ボールと同じ赤色の枠線 */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    z-index: 5;         /* ゲーム画面より前に出す */
+    pointer-events: none; /* マウス操作を邪魔しないようにする */
+}
